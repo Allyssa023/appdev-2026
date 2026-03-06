@@ -1,0 +1,8 @@
+/* App-level overrides — minimal, Chat.jsx handles its own layout */
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  height: 100vh;
+}
